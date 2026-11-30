@@ -8,7 +8,7 @@ The **main hands-on** for the school is the IceCube HESE exercise. A second toy 
 
 | Status | Exercise | Notebook |
 | --- | --- | --- |
-| **Main hands-on** | IceCube HESE public data: MC/data comparisons, flux weights, expected counts, effective area, migration matrices | [`01_HESE_student.ipynb`](01_HESE_student.ipynb) |
+| **Main hands-on** | IceCube HESE public data: MC/data comparisons, flux weights, expected counts, effective area | [`01_HESE_student.ipynb`](01_HESE_student.ipynb) |
 | **Optional / extra practice** | Toy Monte Carlo: event generation, reweighting to physical spectra, and detector response | [`02_Toy_MC_student.ipynb`](optional/02_Toy_MC_student.ipynb) |
 
 **The solutions will be uploaded to this repository after the hands-on session.**
