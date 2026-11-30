@@ -25,7 +25,8 @@ You can run the hands-on directly in your browser without installing anything lo
 
 Click the **Launch Binder** button below to open the Jupyter environment.
 
-[![Launch Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/USERNAME/REPOSITORY/HEAD?urlpath=lab/tree/01_HESE_student.ipynb)
+[![Launch Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/azegarelli/ACME-NeutrinoAstronomyBootcamp-AnalysisTechniques-HandsOn/d1fb203210dd0e593981f64bc8dd41666fac9b18?urlpath=lab%2Ftree%2F01_HESE_students.ipynb)
+
 
 **Important:** Binder sessions are temporary. Remember to download your completed notebook to save your work.
 
